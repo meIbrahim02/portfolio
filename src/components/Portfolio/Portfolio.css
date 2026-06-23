@@ -1,0 +1,85 @@
+/* ── Portfolio.css ───────────────────────────────────────────────── */
+
+/* ── Grid ── */
+.portfolio__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  background: #222;
+  border-top: 3px solid #222;
+}
+
+/* ── Card ── */
+.portfolio__item {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  cursor: pointer;
+  will-change: opacity, transform;
+}
+
+.portfolio__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(20%);
+  transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1),
+              filter 0.4s ease;
+}
+
+.portfolio__item:hover img {
+  transform: scale(1.06);
+  filter: grayscale(0%);
+}
+
+/* ── Label & number overlays ── */
+.portfolio__item-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 14px 12px 10px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.portfolio__item-num {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 9px;
+  font-family: var(--font-mono);
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* ── Navigation arrows ── */
+.portfolio__nav {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.portfolio__nav-btn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--white);
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+  transition: background 0.2s ease;
+}
+
+.portfolio__nav-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 480px) {
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+  }
+}

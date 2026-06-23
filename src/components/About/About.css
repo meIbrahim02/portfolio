@@ -1,0 +1,103 @@
+/* ── About.css ───────────────────────────────────────────────────── */
+
+/* ── Two-column grid ── */
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid var(--border);
+  padding: 0 20px;
+}
+
+/* ── Left nav column ── */
+.about__nav-col {
+  padding: 40px 0;
+  border-right: 1px solid var(--border);
+  will-change: opacity, transform;
+}
+
+.about__nav-group {
+  margin-bottom: 20px;
+}
+
+.about__nav-group--spaced {
+  margin-top: 40px;
+}
+
+.about__nav-label {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--grey);
+  text-transform: lowercase;
+  margin-bottom: 8px;
+}
+
+.about__nav-link {
+  display: block;
+  font-size: 12px;
+  color: var(--white);
+  text-decoration: underline;
+  letter-spacing: 0.05em;
+  line-height: 2;
+  text-transform: lowercase;
+  transition: color 0.2s;
+}
+
+.about__nav-link:hover {
+  color: var(--grey);
+}
+
+/* ── Right column ── */
+.about__right-col {
+  padding: 40px 0 40px 30px;
+  will-change: opacity, transform;
+}
+
+.about__photo {
+  width: 100%;
+  max-width: 280px;
+  margin-bottom: 20px;
+  filter: grayscale(40%) contrast(1.1);
+}
+
+.about__bio {
+  font-size: 9px;
+  color: var(--grey);
+  line-height: 1.8;
+  letter-spacing: 0.05em;
+  max-width: 280px;
+}
+
+/* ── Contact strip ── */
+.about__contacts {
+  border-top: 1px solid var(--border);
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  justify-content: center;
+}
+
+.about__contact-link {
+  font-size: 11px;
+  color: var(--white);
+  text-decoration: underline;
+  letter-spacing: 0.05em;
+  will-change: opacity, transform;
+  transition: color 0.2s;
+}
+
+.about__contact-link:hover {
+  color: var(--grey);
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__nav-col {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}

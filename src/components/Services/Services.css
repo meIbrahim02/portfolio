@@ -1,0 +1,64 @@
+/* ── Services.css ────────────────────────────────────────────────── */
+
+.services {
+  padding: 60px 20px;
+  border-top: 1px solid var(--border);
+}
+
+.services__label {
+  display: block;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  color: var(--grey);
+  border: 1px solid var(--border);
+  padding: 5px 16px;
+  width: fit-content;
+  margin: 0 auto 30px;
+}
+
+.services__inner {
+  position: relative;
+}
+
+/* ── Service list ── */
+.services__list {
+  list-style: none;
+  text-align: center;
+  line-height: 2.2;
+}
+
+.services__item {
+  font-family: var(--font-mono);
+  font-size: clamp(11px, 2vw, 16px);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(240, 237, 230, 0.55);
+  transition: color 0.2s ease;
+  will-change: transform, opacity;
+}
+
+.services__item:hover {
+  color: var(--white);
+}
+
+.services__item--highlight {
+  font-weight: 700;
+  color: var(--white);
+  font-size: clamp(13px, 2.2vw, 18px);
+}
+
+/* ── Aside image floated bottom-right ── */
+.services__aside {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -80px;
+  pointer-events: none;
+}
+
+.services__aside img {
+  width: 160px;
+  height: 200px;
+  object-fit: cover;
+  filter: grayscale(30%) contrast(1.1);
+}

@@ -1,0 +1,28 @@
+/* ── Marquee.css ─────────────────────────────────────────────────── */
+
+.marquee {
+  border-top: 1px solid var(--border);
+  overflow: hidden;
+  padding: 12px 0;
+  white-space: nowrap;
+}
+
+.marquee__track {
+  display: inline-block;
+  animation: marquee-scroll 20s linear infinite;
+  will-change: transform;
+}
+
+.marquee__word {
+  font-family: var(--font-display);
+  font-size: 14px;
+  letter-spacing: 0.3em;
+  color: var(--grey);
+  text-transform: uppercase;
+  margin-right: 60px;
+}
+
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}

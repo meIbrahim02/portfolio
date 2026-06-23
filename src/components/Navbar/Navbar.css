@@ -1,0 +1,47 @@
+/* ── Navbar.css ──────────────────────────────────────────────────── */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 28px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(8px);
+  will-change: transform;
+}
+
+.navbar__left,
+.navbar__right {
+  display: flex;
+  gap: 24px;
+}
+
+.navbar__link {
+  background: none;
+  border: none;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--grey);
+  transition: color 0.2s ease;
+  padding: 0;
+}
+
+.navbar__link:hover {
+  color: var(--white);
+}
+
+.navbar__logo {
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 0.1em;
+  color: var(--white);
+  user-select: none;
+}

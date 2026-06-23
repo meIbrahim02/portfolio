@@ -1,0 +1,23 @@
+/* ── Quote.css ───────────────────────────────────────────────────── */
+
+.quote {
+  border-top: 1px solid var(--border);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.quote__text {
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 6.5vw, 78px);
+  line-height: 1.08;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: var(--white);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.quote__word {
+  display: inline-block;
+  will-change: opacity, transform;
+}

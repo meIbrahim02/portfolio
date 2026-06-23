@@ -1,0 +1,89 @@
+/* ── Tools.css ───────────────────────────────────────────────────── */
+
+/* ── Grid ── */
+.tools__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+  background: #1a1a1a;
+  border: 3px solid #1a1a1a;
+  padding-bottom: 60px;
+}
+
+/* ── Card ── */
+.tools__card {
+  background: var(--black);
+  padding: 16px;
+  will-change: opacity, transform;
+}
+
+.tools__card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.tools__card-name {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  text-transform: capitalize;
+}
+
+.tools__card-num {
+  font-size: 9px;
+  color: var(--grey);
+  font-family: var(--font-mono);
+}
+
+.tools__card-img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  filter: grayscale(40%);
+  margin-bottom: 10px;
+  transition: filter 0.3s ease;
+}
+
+.tools__card:hover .tools__card-img {
+  filter: grayscale(0%);
+}
+
+.tools__card-desc {
+  font-size: 8px;
+  color: var(--grey);
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+}
+
+/* ── "More tools" blank card ── */
+.tools__card--more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111;
+  min-height: 220px;
+}
+
+.tools__card--more p {
+  font-size: 10px;
+  color: var(--grey);
+  text-align: center;
+  letter-spacing: 0.1em;
+  line-height: 2;
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .tools__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .tools__grid {
+    grid-template-columns: 1fr;
+  }
+}
